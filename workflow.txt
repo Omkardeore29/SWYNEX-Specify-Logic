@@ -1,0 +1,10 @@
+ORIGINAL-TO-OUTPUT WORKFLOW
+1. Read the supplied practice-data.csv and data-dictionary.csv.
+2. Preserved all three supplied CSV files unchanged in input_originals/.
+3. Derived the Boolean relation from the 16 expected_output records.
+4. Enumerated all 16 binary input combinations into truth_table.csv.
+5. Implemented the assumed clocked behavior in digital_controller.v.
+6. Checked all 16 supplied records and two synthetic invalid-input cases
+   with validate_logic.py.
+7. Recorded the validation output in validation_evidence.txt.
+8. Filled the supplied validation template in validation_results.csv.

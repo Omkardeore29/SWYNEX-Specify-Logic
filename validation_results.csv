@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,"T08: reset=0, enable=1, input_a=1, input_b=1; equation gives 1."
+T02,Missing or empty input,REJECT (missing input_a),REJECT (missing input_a),PASS,Synthetic negative test: input_a omitted; no default/imputation; input record rejected.
+T03,Constraint violation,REJECT (input_a must be 0 or 1),REJECT (input_a=2),PASS,Synthetic negative test: input_a=2 is outside the documented 1-bit domain; record rejected.
