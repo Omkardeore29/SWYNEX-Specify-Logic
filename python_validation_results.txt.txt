@@ -1,0 +1,4 @@
+C:\Users\VirajBhalsing\OneDrive\Desktop\all documents\omkar\internship\SWYNEX-Specify-Logic-main\SWYNEX-Specify-Logic-main>python validate_logic.py
+Practice-data validation: PASS (16/16 records)
+Missing-input test: PASS (input_a must be 0 or 1; received '')
+Constraint-violation test: PASS (input_a must be 0 or 1; received '2')
