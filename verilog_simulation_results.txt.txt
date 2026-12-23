@@ -1,0 +1,8 @@
+[2026-12-23 08:02:50 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+PASS reset=0 enable=0 a=0 b=0 output=0
+PASS reset=0 enable=1 a=1 b=1 output=1
+PASS reset=1 enable=1 a=1 b=1 output=0
+PASS reset=0 enable=1 a=1 b=0 output=0
+All directed testbench cases passed.
+testbench.sv:38: $finish called at 46000 (1ps)
+Done
