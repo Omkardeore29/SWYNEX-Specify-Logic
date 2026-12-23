@@ -1,6 +1,6 @@
 import csv
 
-INPUT = "input_originals/practice-data.csv"
+INPUT = "practice-data.csv"
 
 def validate_binary(value, field):
     if value not in ("0", "1"):
