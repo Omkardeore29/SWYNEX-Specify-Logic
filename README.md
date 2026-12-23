@@ -5,8 +5,7 @@ Specify the logic for a simulated digital controller and provide a truth table,
 clock/reset assumptions, validation evidence, and a reproducible workflow.
 
 ## 2. Supplied inputs
-The original `practice-data.csv`, `data-dictionary.csv`, and
-`validation-template.csv` are preserved unchanged in `input_originals/`.
+The original `practice-data.csv`, `data-dictionary.csv`, and `validation-template.csv` files are preserved unchanged in the repository root directory.
 The practice dataset contains 16 records with fields:
 `case_id`, `reset`, `enable`, `input_a`, `input_b`, `expected_output`.
 The data dictionary describes these as fictional practice values; it does
