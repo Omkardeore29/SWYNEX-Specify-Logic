@@ -1,4 +1,4 @@
-test_id,test_description,expected_result,observed_result,status,evidence
-T1,Normal valid input,Validation passes,Validation passes,PASS,python_validation_results.txt
-T2,Missing input_a,ValueError raised,ValueError raised,PASS,python_validation_results.txt
-T3,Invalid input_a value 2,ValueError raised,ValueError raised,PASS,python_validation_results.txt
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,,,,
+T02,Missing or empty input,,,,
+T03,Constraint violation,,,,
