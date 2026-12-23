@@ -1,4 +1,4 @@
-reset,enable,input_a,input_b,output_y
+reset,enable,input_a,input_b,expected_output
 0,0,0,0,0
 0,0,0,1,0
 0,0,1,0,0
